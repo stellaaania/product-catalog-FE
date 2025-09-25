@@ -1,0 +1,160 @@
+|CTAG_1663167284_18455859_4204_0
+composer -v
+/bin/bash -c "$(curl -fsSL https://php.new/install/mac/8.4)"
+/bin/bash -d "$(curl -fsSL https://php.new/install/mac/8.4)"
+# Run as administrator... Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [Sw
+composer create-project laravel/laravel laravel12
+  clear
+cd laravel12\ 
+|hp artisan serve
+|omposer require laravel/breeze --dev
+|hp artisan breeze:install blade
+|pm install
+|pm run dev
+|hp artisan migrate
+|hp artisan serve
+|hp -v
+clear
+|hp -v
+php -v
+C:\laragon\bin\composer\
+php C:\laragon\bin\composer\composer.phar install
+C:\laragon\www\paws-petshop
+cd C:\laragon\www\paws-petshop
+|omposer install
+|omposer -V
+C:\laragon\bin\composer\composer.phar
+CREATE DATABASE laravel12;
+composer create-project laravel/laravel-dummy
+composer create-project laravel/laravel laravel-dummy
+|d laravel-dummy\
+|hp artisan serve
+|omposer require laravel/breeze --dev
+php artisan breeze:install blade
+|pm install
+|pm run dev
+|hp artisan migrate
+|hp artisan serve
+php artsan serve
+|hp artisan serve
+cd laravel-dummy\
+|hp artisan serve
+cleaclear
+|omposer require laravel/breeze --dev
+|pm install
+|pm run dev
+Y
+|hp artisan migrate
+php artisan make:seeder DemoUserSeeder
+|hp artisan serve
+|omposer create-project laravel/laravel api-crud
+|d api-crud
+|hp artisan serve
+|omposer require laravel/sanctum
+|hp artisan vendor:publish --provider="Laravel\Sanctum\SanctumServiceProvider"
+|hp artisan migrate
+composer create-project laravel/laravel api-crud
+cd api-crud
+|hp artisan serve
+composer require laravel/sanctum
+php artisan vendor:publish --provider="Laravel\Sanctum\SanctumServiceProvider"
+|hp artisan migrate
+composer create-project laravel/laravel crud-api
+cd crud-api
+|hp artisan serve
+|omposer install
+.env.example .env
+.env
+Copy-Item .env.example .env
+|d Studio_MirotaKlikAPI
+dir /a
+|d..
+cd Studio_MirotaKlikAPI
+|d C:\Studio_MirotaKlikAPI
+cd Studip_MirotaKlikAPI
+cd C:\Studio_MirotaKlikAPI
+|d:\laragon\www\Studio_MirotaKlikAPI
+cd..
+cd:\laragon\www\Studio_MirotaKlikAPI
+C:\laragon\www\Studio_MirotaKlikAPI
+|d C:\laragon\www\Studio_MirotaKlikAPI
+|hp artisan serve
+|omposer install
+|hp artisan key:generate
+copy .env.example .env
+|hp artisan key:generate
+|hp artisan serve
+composer -V
+cd C:\laragon\www\Studio_MirotaKlikAPI
+composer install
+composer update
+composer composer require fruitcake/laravel-cors
+composer install --ignore-platform-req=ext-imagick --ignore-platform-req=ext-zip
+composer require fruitcake/laravel-cors --ignore-platform-req=ext-imagick --ignore-platform-req=ext-zip
+cp .env.example .env
+php artisan key:generate
+|hp artisan migrate
+|hp artisan serve
+|omposer create-project laravel/laravel product-catalog
+|d product-catalog
+|omposer require laravel/breeze --dev
+|hp artisan breeze:install api
+|hp artisan migrate
+php artisan make:model Product -m
+php artisan make:controller Api/ProductController --api
+|hp artisan migrate:fresh --seed
+npm create vite@latest product-catalog-frontend -- --template react
+cd product-catalog-frontend
+|pm install
+npm install axios react-router-dom
+|d product-catalog
+npm create vite@latest product -- --template react
+cd product
+ npm install
+ npm run dev
+composer create-project laravel/laravel product-catalog
+|d product-catalog
+|omposer require laravel/breeze --dev
+|hp artisan breeze:install api
+ php artisan migrate
+php artisan make:model Product -mcrR
+|hp artisan make:seeder ProductSeeder
+|hp artisan db:seed --class=ProductSeeder
+php artisan make:seeder ProductSeeder
+|hp artisan db:seed --class=ProductSeeder
+|hp artisan migrate
+mysql
+|hp artisan migrate
+php artisan db:seed --class=ProductSeeder
+|REATE DATABASE product_catalog;
+php artisan migrate:fresh --seed
+|ysql -u root -p product_catalog < database.sql
+mysql -u root -p product_catalog < database.sql
+CREATE DATABASE product_catalog;
+|ysql -u root -p
+php artisan make:migration create_penggunas_table
+|hp artisan migrate
+|hp artisan migrate
+cd C:\laragon\www
+|kdir product-catalog
+|d product-catalog
+|omposer create-project laravel/laravel backend
+mkdir product-catalog
+cd product-catalog
+composer create-project laravel/laravel backend
+cd backend
+|omposer require laravel/breeze --dev
+|d C:\laragon\www\product-catalog
+composer require laravel/breeze --dev
+php artisan breeze:install api
+npm install && npm run build
+php artisan migrate
+php artisan db:seed
+php artisan serve
+cd C:\laragon\www\product-catalog
+npm create vite@latest frontend --template react
+cd frontend
+npm install
+npm run dev
+cd C:\laragon\www\product
+mysql -u root -p
